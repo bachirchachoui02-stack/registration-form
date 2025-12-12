@@ -1,0 +1,187 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: #e9f6f9;
+  min-height: 100vh;              /* ensure body is full viewport height */
+  display: flex;                  /* enable flex centering */
+  justify-content: center;        /* center horizontally */
+  align-items: center;            /* center vertically */
+  padding: 20px;                  /* small padding for mobile spacing */
+  box-sizing: border-box;
+}
+
+/* Background shapes */
+.bg-shape {
+    position: absolute;
+    width: 350px;
+    height: 350px;
+    border-radius: 50%;
+    filter: blur(80px);
+    opacity: 0.4;
+}
+
+.shape1 {
+    background: #0aa2c0;
+    top: -80px;
+    left: -70px;
+}
+
+.shape2 {
+    background: #88d3e8;
+    bottom: -80px;
+    right: -70px;
+}
+
+/* Card container */
+.container {
+  width: 380px;
+  max-width: calc(100% - 40px);   /* prevents overflow on small screens */
+  padding: 30px;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  border-radius: 18px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  animation: fadeIn 0.8s ease forwards;
+  z-index: 10;                     /* keep card above background shapes */
+}
+
+/* Fade animation */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Header styles */
+.header {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.logo {
+    margin-bottom: 10px;
+}
+
+.header h1 {
+    color: #0a728c;
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.header p {
+    color: #777;
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+/* Floating label input */
+.input-group {
+    position: relative;
+    margin-top: 20px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px;
+
+    border: none;
+    border-bottom: 2px solid #ccc;
+    background: transparent;
+
+    font-size: 15px;
+    outline: none;
+
+    transition: 0.3s;
+}
+
+.input-group label {
+    position: absolute;
+    left: 0;
+    top: 12px;
+    color: #888;
+
+    font-size: 15px;
+    pointer-events: none;
+    transition: 0.3s;
+}
+
+/* Floating animation */
+.input-group input:focus {
+    border-color: #0aa2c0;
+}
+
+.input-group input:focus + label,
+.input-group input:not(:placeholder-shown) + label {
+    top: -8px;
+    font-size: 12px;
+    color: #0aa2c0;
+}
+
+/* Select groups */
+.select-group {
+    margin-top: 20px;
+}
+
+.select-group label {
+    font-size: 14px;
+    color: #0a728c;
+    font-weight: 500;
+}
+
+.select-group select {
+    width: 100%;
+    margin-top: 6px;
+    padding: 12px;
+
+    border-radius: 8px;
+    border: 1px solid #bcdbe2;
+
+    font-size: 15px;
+    background: #f8feff;
+
+    transition: 0.3s;
+}
+
+.select-group select:focus {
+    border-color: #0aa2c0;
+    outline: none;
+}
+
+/* Button */
+.btn {
+    width: 100%;
+    margin-top: 25px;
+    padding: 12px;
+
+    border: none;
+    border-radius: 8px;
+
+    background: linear-gradient(135deg, #0aa2c0, #0a88a8);
+    color: white;
+
+    font-size: 16px;
+    font-weight: 500;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(10,162,192,0.3);
+}
+
+/* Message area */
+#message {
+    text-align: center;
+    margin-top: 15px;
+    font-weight: 500;
+    font-size: 14px;
+}
